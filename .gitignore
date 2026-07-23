@@ -1,0 +1,37 @@
+# Environment Variables (SANGAT PENTING: Jangan push password ke GitHub)
+.env
+*.env
+!.env.example
+
+# Exclude testing, warmup, and workflow files
+concurrent_test.py
+test_beban.py
+warmup.py
+workflows.json
+
+# PostgreSQL Data & Databases
+pgdata/
+*.db
+*.sqlite
+storages/
+
+# Dependency & Build Folders
+node_modules/
+dist/
+build/
+.vite/
+
+# Editor backups / temp files
+*.save
+*.save.*
+*~
+.DS_Store
+Thumbs.db
+
+# Python caches
+__pycache__/
+*.pyc
+*.pyo
+
+# Logs
+*.log

@@ -1,0 +1,12 @@
+{
+  "name": "chromadb-ui",
+  "version": "1.0.0",
+  "description": "Simple ChromaDB Admin UI",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.0"
+  }
+}
